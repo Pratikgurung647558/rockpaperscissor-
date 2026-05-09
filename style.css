@@ -1,0 +1,44 @@
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    font-weight:bold;
+    margin: 0;
+    flex-direction: column;
+    align-items: center;
+    
+}
+.choices{
+    margin-bottom: 30px;
+}
+
+.choices button{
+    font-size: 7.5rem;
+    min-width: 150px;
+    margin: 0 20px;
+    border-radius: 50px;
+    border: none; 
+    cursor: pointer;
+    transition: 0.5s ease;
+}
+.choices button:hover{
+    transform: scale(1.1);
+}
+#playerDisplay, #computerDisplay{
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+#resultDisplay{
+    font-size: 5rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.score{
+    font-size: 2rem;
+}
+.greentext,#playerScore{
+    color: green;
+}
+.redtext,#computerScore{
+    color: red;
+}
